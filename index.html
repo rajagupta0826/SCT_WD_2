@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Advanced Weather App</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Video Background -->
+  <video autoplay muted loop id="bg-video">
+    <source src="https://cdn.coverr.co/videos/coverr-cloudy-sky-1560087509427?download=1080p" type="video/mp4">
+  </video>
+
+  <!-- Weather Container -->
+  <div class="container">
+
+    <!-- Dark Mode -->
+    <div class="top-bar">
+
+      <h1>Weather App</h1>
+
+      <button id="theme-toggle">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+
+      <input type="text" id="city-input" placeholder="Enter city name">
+
+      <button id="search-btn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+
+      <button id="location-btn">
+        <i class="fa-solid fa-location-dot"></i>
+      </button>
+
+    </div>
+
+    <!-- Error -->
+    <p id="error"></p>
+
+    <!-- Weather Card -->
+    <div class="weather-box">
+
+      <img id="weather-icon" src="" alt="">
+
+      <h2 id="temp">--°C</h2>
+
+      <h3 id="city">Search Your City</h3>
+
+      <p id="description">Weather Description</p>
+
+      <div class="details">
+
+        <div class="detail-card">
+          <i class="fa-solid fa-water"></i>
+          <p>Humidity</p>
+          <span id="humidity">--%</span>
+        </div>
+
+        <div class="detail-card">
+          <i class="fa-solid fa-wind"></i>
+          <p>Wind</p>
+          <span id="wind">-- km/h</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
